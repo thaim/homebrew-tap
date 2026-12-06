@@ -5,13 +5,13 @@
 class Driftcollect < Formula
   desc "A CLI tool that detects and imports unmanaged cloud resources into Terraform"
   homepage "https://github.com/thaim/driftcollect"
-  version "0.2.2"
+  version "0.2.3"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/thaim/driftcollect/releases/download/v0.2.2/driftcollect_0.2.2_darwin_arm64.tar.gz"
-      sha256 "d6b8bd96fbd37273fbe64c51ad3fa86ebe433c1f8eea0f504440c3e44a48f7cd"
+      url "https://github.com/thaim/driftcollect/releases/download/v0.2.3/driftcollect_0.2.3_darwin_arm64.tar.gz"
+      sha256 "dd1c1a8c61cf5177eeccfdf6a0ac9d50be8cb8f9b52e14e8e944a007e92a8255"
 
       define_method(:install) do
         bin.install "driftcollect"
@@ -21,15 +21,15 @@ class Driftcollect < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/thaim/driftcollect/releases/download/v0.2.2/driftcollect_0.2.2_linux_amd64.tar.gz"
-      sha256 "c115951540ef1d8c6e2e0f9eca15099636d13d64cb183708b0aa35dc19a8fd26"
+      url "https://github.com/thaim/driftcollect/releases/download/v0.2.3/driftcollect_0.2.3_linux_amd64.tar.gz"
+      sha256 "68bec754fdd43f189d009652fe855d232ffd00e9d7b9f136e9ffc36e7cc6a513"
       define_method(:install) do
         bin.install "driftcollect"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/thaim/driftcollect/releases/download/v0.2.2/driftcollect_0.2.2_linux_arm64.tar.gz"
-      sha256 "c7b9ef6abe251c84ecee01646d8c77aa3383ec6fca309921aa314e99850928fb"
+      url "https://github.com/thaim/driftcollect/releases/download/v0.2.3/driftcollect_0.2.3_linux_arm64.tar.gz"
+      sha256 "b6337f5f7f16f8b05a3462bd36df00c44e0d9aceb2c96243f8f818524fe6b989"
       define_method(:install) do
         bin.install "driftcollect"
       end
